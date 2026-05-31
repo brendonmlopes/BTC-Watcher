@@ -1,0 +1,9 @@
+.pio/
+.vscode/
+.codex/
+.agents/
+skills/
+skills-lock.json
+
+# Local secrets
+include/config.h
